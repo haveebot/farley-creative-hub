@@ -1,4 +1,7 @@
 /**
+ * OFF since 2026-12-18 (Winston): not in vercel.json, so nothing calls it. It woke
+ * the database every hour. Put it back in vercel.json to turn it on again.
+ *
  * Lead-poll cron tick — pulls inbound emails labeled `Hub/Leads` and
  * extracts leads via Claude.
  *

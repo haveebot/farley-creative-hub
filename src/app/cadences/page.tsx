@@ -31,7 +31,7 @@ export default async function CadencesPage() {
             </p>
             <h1 className="text-2xl font-serif mb-2">Cadences</h1>
             <p className="text-sm text-muted leading-relaxed">
-              Build a sequence of touchpoints, then enroll prospects from the pipeline. Claude drafts each step in your brand voice using what you know about the prospect; the cron tick sends each at its scheduled time.
+              Build a sequence of touchpoints, then enroll prospects from the pipeline. Claude drafts each step in your brand voice using what you know about the prospect. Automatic drafting is off right now, so enrolled steps wait.
             </p>
           </header>
           <PipelineTabs active="cadences" />

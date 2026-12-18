@@ -130,7 +130,7 @@ export async function POST(request: Request) {
     errors,
     next_step:
       labeledCount > 0
-        ? "Labeled messages will be processed at the next /api/cron/lead-poll tick (within 30 min). Or trigger the cron manually to process now."
+        ? "Messages are labeled. Lead capture is off (2026-12-18), so they wait until /api/cron/lead-poll runs again."
         : "No messages were labeled. Check the dry_run preview to debug the query.",
   });
 }

@@ -34,10 +34,11 @@ export default async function WorkspaceSettingsPage({
             <p className="text-sm text-muted leading-relaxed">
               Two Workspace roles. Cadence drafts + sends go through the{" "}
               <strong>Sending identity</strong> mailbox (her studio identity).
-              Job-alert lead capture polls the <strong>Lead source</strong>{" "}
+              Job-alert lead capture reads the <strong>Lead source</strong>{" "}
               mailbox (typically where alerts already arrive — could be a
               different account). Each can be connected independently; they
-              don't have to be the same mailbox.
+              don't have to be the same mailbox. Automatic drafting and lead
+              capture are both off right now.
             </p>
             <p className="text-xs text-muted mt-4">
               <a href="/settings" className="underline">← Settings</a>

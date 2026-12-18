@@ -48,7 +48,8 @@ export default function BackfillForm({ workspaceEmail }: { workspaceEmail: strin
         Gmail filters only label INCOMING mail. Past alerts already in{" "}
         <strong>{workspaceEmail}</strong>'s inbox don't get the{" "}
         <code>Hub/Leads</code> label automatically. This form retroactively
-        labels matching past mail so the cron picks it up on its next tick.
+        labels matching past mail. Lead capture is off right now, so labeled
+        mail waits until it is turned back on.
       </p>
 
       <label className="block text-sm font-medium mb-1">Gmail search query</label>
@@ -88,7 +89,7 @@ export default function BackfillForm({ workspaceEmail }: { workspaceEmail: strin
           onClick={() => {
             if (
               confirm(
-                `Apply the "Hub/Leads" label to up to ${limit} matching past messages? They'll be parsed into lead rows on the next cron tick.`,
+                `Apply the "Hub/Leads" label to up to ${limit} matching past messages? Lead capture is off right now, so they'll wait, labeled, until it's turned back on.`,
               )
             ) {
               run(false);
@@ -116,7 +117,7 @@ export default function BackfillForm({ workspaceEmail }: { workspaceEmail: strin
                 {result.matched && result.matched > 0 ? (
                   <p className="text-xs text-muted mt-1">
                     Click <strong>Apply label →</strong> to label all of them
-                    (cron processes them on the next tick at :30).
+                    (lead capture is off right now, so they wait until it is back on).
                   </p>
                 ) : (
                   <p className="text-xs text-muted mt-1">
